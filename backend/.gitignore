@@ -1,0 +1,5 @@
+# Ignore database environment configs
+.env
+
+# Ignore node modules
+node_modules/
